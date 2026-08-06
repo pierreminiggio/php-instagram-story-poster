@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.0.0",
-        "pierreminiggio/github-action-run-starter-and-artifact-downloader": "^2.0"
+        "pierreminiggio/github-action-run-starter-and-artifact-downloader": "^4.0"
     },
     "autoload": {
         "psr-4": {

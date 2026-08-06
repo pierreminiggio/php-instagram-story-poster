@@ -46,7 +46,8 @@ class InstagramStoryPoster
                 $refreshTime,
                 $retries,
                 $inputs,
-                $ref
+                $ref,
+                deleteAfterDownloading: true
             );
         } catch (Exception $e) {
             throw new InstagramStoryPosterException($e->getMessage());
